@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>City Dashboard – Turku</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+</head>
+
+<body>
+  <header>
+    <h1>City Dashboard – Turku</h1>
+    <button id="theme-toggle" aria-label="Vaihda teema">🌙 / ☀️</button>
+  </header>
+
+  <main>
+    <section class="card" id="weather-card">
+      <h2>Sää</h2>
+      <div id="weather-content">Ladataan...</div>
+    </section>
+
+    <section id="map" aria-label="Kartan alue"></section>
+
+    <section class="card" id="air-card">
+      <h2>Ilmanlaatu</h2>
+      <div id="air-content">Ladataan...</div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data: FMI (sää), OpenAQ (ilmanlaatu), OSM/Overpass (POI)</p>
+    <p>Projekti: City Dashboard – Turku</p>
+  </footer>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

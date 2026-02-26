@@ -1,0 +1,163 @@
+:root {
+    --bg: #f3f3f3;
+    --text: #222;
+    --card-bg: #ffffff;
+    --accent: #0077ff;
+}
+
+body.dark {
+    --bg: #1e1e1e;
+    --text: #e7e7e7;
+    --card-bg: #2a2a2a;
+    --accent: #4aa8ff;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background: var(--card-bg);
+    border-bottom: 2px solid var(--accent);
+}
+
+main {
+    display: grid;
+    gap: 1rem;
+    padding: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+#map {
+    height: 400px;
+    grid-column: 1/-1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+footer {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: var(--card-bg);
+    text-align: center;
+}
+
+#air-card {
+  padding: 1.2rem;
+}
+
+.aq-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  margin-bottom: 0.4rem;
+  color: #fff;
+  font-size: 15px;
+}
+
+.aq-row .aq-icon {
+  font-size: 20px;
+}
+
+.aq-info strong {
+  display: block;
+  font-size: 15px;
+}
+
+.aq-info span {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.good {
+  background: #4CAF50;  
+}
+
+.moderate {
+  background: #FFC107;  
+  color: #222;
+}
+
+.bad {
+  background: #F44336;  
+}
+
+.aq-loading,
+.aq-empty,
+.aq-error {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.aq-row {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  margin-bottom: 0.45rem;
+  color: #fff;
+
+  opacity: 0;
+  transform: translateY(8px);
+  animation: aqFadeIn 0.4s ease forwards;
+}
+
+.aq-row:nth-child(1) { animation-delay: 0.00s; }
+.aq-row:nth-child(2) { animation-delay: 0.06s; }
+.aq-row:nth-child(3) { animation-delay: 0.12s; }
+.aq-row:nth-child(4) { animation-delay: 0.18s; }
+
+@keyframes aqFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0);   }
+}
+
+.aq-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+.aq-info strong {
+  font-size: 15px;
+}
+.aq-info span {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.good {
+  background: #4CAF50;
+}
+
+.moderate {
+  background: #FFC107;
+  color: #222;
+}
+
+.bad {
+  background: #F44336;
+}
